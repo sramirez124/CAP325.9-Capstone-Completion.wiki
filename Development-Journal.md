@@ -1,1 +1,1 @@
-Welcome to the CAP325.9-Capstone-Completion journal! Below will just be my thoughts and ideas or any other media for the project. I will try to do a day by day look so people can see what went into the apps development
+Welcome to the Herculean Task journal! Below will just be my thoughts and ideas or any other media for the project. I will try to do a day by day look so people can see what went into the apps development
