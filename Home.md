@@ -2,4 +2,5 @@ Welcome to the Herculean Task journal! Below will be an index to all the entries
 
 # SPRINT 1
 ***
-1. [Daily Journal](https://github.com/sramirez124/CAP325.9-Capstone-Completion/wiki/Daily-Entry)
+1. [Sprint 1 Daily Journal](https://github.com/sramirez124/CAP325.9-Capstone-Completion/wiki/Daily-Entry)
+2. 
