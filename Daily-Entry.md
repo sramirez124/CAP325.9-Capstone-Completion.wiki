@@ -15,3 +15,6 @@ I also finished the schema for the Users sign up and the schema for the Task. Al
 
 Server is not up and running! It is also fully connected to mongoDB with mongoose so as of now the app is working on the backend! It is always exciting to see information you gave show up on a database. Now work can begin on the frontend now that I know I can send data to a database and have it stored. Future challenges for me will be making sure task set by each user will stay with them, but it will be a welcomed challenge.
 
+`app.listen(PORT, () => {
+    console.log(`Server is running on ${PORT}`)
+})`
