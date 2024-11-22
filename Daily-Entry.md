@@ -1,4 +1,4 @@
-# Basic Project set up complete
+# Basic Project set up complete 11/18
 
 While everything is done now, I for some reason had a hard time making the folders themselves. I created everything perfectly the first time but forgot to have git ignore the node_modules folder on my backend, ended up sending 7k+ items on my first commit. Long story short I had to deleted everything and start over. Thankfully it all worked. I was able to connect the server from MongoDB with Mongoose, which was the end of this [task](https://herculestask.atlassian.net/jira/software/projects/SCRUM/boards/1?selectedIssue=SCRUM-5) off the Sprint for the backend. 
 
@@ -6,4 +6,7 @@ I also finished the schema for the Users sign up and the schema for the Task. Al
 
 # Wireframe
 ![Wireframe](https://github.com/user-attachments/assets/76dd3a46-715b-401c-9703-d22a58946632)
+
+# Server up and running 11/19
+Server is not up and running! It is also fully connected to mongoDB with mongoose so as of now the app is working on the backend! It is always exciting to see information you gave show up on a database. Now work can begin on the frontend now that I know I can send data to a database and have it stored. Future challenges for me will be making sure task set by each user will stay with them, but it will be a welcomed challenge.
 
