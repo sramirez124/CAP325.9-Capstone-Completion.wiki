@@ -35,7 +35,6 @@ app.post('/tasks', async (req, res) => {
         // const user = await User.findById(id)
         // user.tasks.push(req.body)
         // await user.save()
-
         res.status(201).json(task)        
     } catch (error) {
         res.send(error).status(400)
