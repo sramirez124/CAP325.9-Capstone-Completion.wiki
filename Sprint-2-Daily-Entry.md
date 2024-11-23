@@ -18,28 +18,7 @@ With the back end working (for now), it was time to start working on the front e
 
 ### The Kinda Good
 
-Today is when most of the front end was completed, and for the most part it went as smooth as it could go. I ran into some trouble making sure the back end connected fully with the front end, but for my first time actually doing it I will say I was impressed with how smoothly it did go. Of course there are bugs I still need to fix and that are still "bugging" me. Below is the code that haunts my dreams (literally)
-
-// Create a Task
-`app.post('/tasks', async (req, res) => {`
-    `try{`
-        `const {title, description, priority, dueDate, id} = req.body`
-        `Task.create({`
-            `title: title,`
-            `description: description,`
-            `priority: priority,`
-            `dueDate: dueDate,`
-            `userId: id`
-        `})`
-        `// NOT WORKING`
-        `// const user = await User.findById(id)`
-        `// user.tasks.push(req.body)`
-        `// await user.save()`
-        `res.status(201).json(task)        `
-    `} catch (error) {`
-        `res.send(error).status(400)`
-    `}`
-`})`
+Today is when most of the front end was completed, and for the most part it went as smooth as it could go. I ran into some trouble making sure the back end connected fully with the front end, but for my first time actually doing it I will say I was impressed with how smoothly it did go. Of course there are bugs I still need to fix and that are still "bugging" me.
 
 ### The Bad
 
